@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Qianli Ma（A-Znk）的个人学术主页。大模型安全研究、论文、教育经历、研究实习与开源项目。">
+    <meta name="theme-color" content="#4e2a84">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Qianli Ma · 个人主页">
+    <meta property="og:description" content="大模型系统与安全研究、开源项目和技术写作。">
+    <title>Qianli Ma · 个人主页</title>
+    <link rel="alternate" hreflang="en" href="./en.html">
+    <link rel="icon" href="./assets/marks/a-znk.svg" type="image/svg+xml">
+    <link rel="preload" href="./assets/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body id="top">
+    <svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+      <symbol id="icon-book-open" viewBox="0 0 24 24">
+        <path d="M12 5v16" />
+        <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+      </symbol>
+      <symbol id="icon-briefcase-business" viewBox="0 0 24 24">
+        <path d="M12 12h.01" />
+        <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+        <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+        <rect width="20" height="14" x="2" y="6" rx="2" />
+      </symbol>
+      <symbol id="icon-code-xml" viewBox="0 0 24 24">
+        <path d="m18 16 4-4-4-4" />
+        <path d="m6 8-4 4 4 4" />
+        <path d="m14.5 4-5 16" />
+      </symbol>
+      <symbol id="icon-file-text" viewBox="0 0 24 24">
+        <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+        <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+        <path d="M10 9H8" />
+        <path d="M16 13H8" />
+        <path d="M16 17H8" />
+      </symbol>
+      <symbol id="icon-git-fork" viewBox="0 0 24 24">
+        <circle cx="12" cy="18" r="3" />
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="18" cy="6" r="3" />
+        <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+        <path d="M12 12v3" />
+      </symbol>
+      <symbol id="icon-graduation-cap" viewBox="0 0 24 24">
+        <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+        <path d="M22 10v6" />
+        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+      </symbol>
+      <symbol id="icon-languages" viewBox="0 0 24 24">
+        <path d="m5 8 6 6" />
+        <path d="m4 14 6-6 2-3" />
+        <path d="M2 5h12" />
+        <path d="M7 2h1" />
+        <path d="m22 22-5-10-5 10" />
+        <path d="M14 18h6" />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+      </symbol>
+      <symbol id="icon-notebook-pen" viewBox="0 0 24 24">
+        <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+        <path d="M2 6h4" />
+        <path d="M2 10h4" />
+        <path d="M2 14h4" />
+        <path d="M2 18h4" />
+        <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+        <path d="m21.854 2.147-10.94 10.939" />
+      </symbol>
+      <symbol id="icon-trophy" viewBox="0 0 24 24">
+        <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+        <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+        <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+        <path d="M4 22h16" />
+        <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+        <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+      </symbol>
+      <symbol id="icon-user-round" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="5" />
+        <path d="M20 21a8 8 0 0 0-16 0" />
+      </symbol>
+      <symbol id="icon-zoom-in" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" x2="16.65" y1="21" y2="16.65" />
+        <line x1="11" x2="11" y1="8" y2="14" />
+        <line x1="8" x2="14" y1="11" y2="11" />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="navigation-wrapper site-shell">
+        <a class="site-name" href="#top" lang="en">
+          <img class="site-mark" src="./assets/marks/a-znk.svg" width="30" height="30" alt="">
+          <span>Qianli Ma<span class="name-dot" aria-hidden="true">.</span></span>
+        </a>
+        <nav class="top-navigation" aria-label="主页导航">
+          <ul>
+            <li>
+              <a href="#about">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-user-round"></use></svg>
+                <span>简介</span>
+              </a>
+            </li>
+            <li>
+              <a href="#publications">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-book-open"></use></svg>
+                <span>论文</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-briefcase-business"></use></svg>
+                <span>实习</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-code-xml"></use></svg>
+                <span>开源项目</span>
+              </a>
+            </li>
+            <li>
+              <a href="#writing">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-notebook-pen"></use></svg>
+                <span>写作</span>
+              </a>
+            </li>
+            <li>
+              <a class="language" href="./en.html" lang="en" hreflang="en" aria-label="Read in English">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-languages"></use></svg>
+                <span>EN</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-shell" id="main" tabindex="-1">
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="hero-heading">
+          <p class="eyebrow">中国科学技术大学</p>
+          <h1 id="name" lang="en">Qianli Ma<span class="name-dot" aria-hidden="true">.</span></h1>
+          <p class="hero-role">网络空间安全硕士生 · 大模型安全与评测</p>
+        </div>
+        <figure class="hero-portrait">
+          <img src="./assets/avatar.jpg" width="680" height="680" alt="A-Znk 的博客头像" fetchpriority="high">
+          <figcaption>A-Znk</figcaption>
+        </figure>
+        <div class="hero-details">
+          <ul class="research-topics" aria-label="研究兴趣">
+            <li>安全对齐与表征</li>
+            <li>安全评测</li>
+            <li>多模态模型溯源</li>
+          </ul>
+          <ul class="contact-links" aria-label="联系方式与个人资料">
+            <li class="contact-primary-item">
+              <a class="contact-primary" href="mailto:I.OVE@outlook.com">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg>
+                <span>邮件联系</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=NTwrnCIAAAAJ" lang="en">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-graduation-cap"></use></svg>
+                <span>Google Scholar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Yuki-zik" lang="en">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-git-fork"></use></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://a-znk.com/">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-notebook-pen"></use></svg>
+                <span>博客</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://t.me/A_Znkv">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-send"></use></svg>
+                <span>Telegram 频道</span>
+              </a>
+            </li>
+          </ul>
+          <div class="hero-bio">
+            <p>我研究<strong>大模型安全对齐和评测可靠性</strong>，关注训练如何改变模型内部的安全表征，也研究如何在只能访问输入和输出时判断多模态模型的来源。</p>
+            <p>我发表过关于语音隐私、间接提示注入防御和语音情感识别的研究，也开发实验与评测工具。研究和工程实践记录在我的<a href="https://a-znk.com/">博客</a>上。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="news" aria-labelledby="news-title">
+        <div class="section-heading">
+          <h2 id="news-title">近况</h2>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time class="date" datetime="2026-11-13">2026.11</time>
+            <p><a href="https://github.com/Yuki-zik/obsidian-vivid/releases/tag/0.3.3">Vivid 0.3.3</a> 发布。插件可以在 Obsidian 笔记里渲染交互图表和数据表。</p>
+          </li>
+          <li>
+            <time class="date" datetime="2026-10">2026.10</time>
+            <p>间接提示注入防御研究 <a href="#beyond-over-refusal">Beyond Over-Refusal</a> 发表在 <strong>Findings of EMNLP 2026</strong>。</p>
+          </li>
+          <li>
+            <time class="date" datetime="2026">2026</time>
+            <p>多语种语音隐私研究 <a href="#duap">DUAP</a> 发表在 <strong>IEEE TIFS</strong>。</p>
+          </li>
+        </ul>
+        <details class="archive">
+          <summary>更早近况 <span class="archive-count">4</span></summary>
+          <ul class="news-list">
+            <li>
+              <time datetime="2026-04-11">2026.04</time>
+              <p>发布<a href="https://a-znk.com/posts/myblog-design-manual">博客设计说明书</a>，记录主题导航与文章阅读页的设计。</p>
+            </li>
+            <li>
+              <time datetime="2026-02-20">2026.02</time>
+              <p>发布<a href="https://a-znk.com/posts/paragraph-anchor-design">段落锚点短评的最小实现</a>。</p>
+            </li>
+            <li>
+              <time datetime="2025-11-13">2025.11</time>
+              <p>语音情感识别论文 <a href="#mascnn">MASCNN</a> 在 <strong>IJAACS</strong> 在线发表。</p>
+            </li>
+            <li>
+              <time datetime="2025-09-25">2025.09</time>
+              <p><a href="#oxicams">荧光传感与机器学习研究</a>发表在 <strong>Analytical Chemistry</strong>。</p>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <h2 id="publications-title">论文</h2>
+          <a class="section-link" href="https://scholar.google.com/citations?user=NTwrnCIAAAAJ" lang="en">Google Scholar</a>
+        </div>
+        <p class="list-label">代表论文</p>
+        <ul class="publication-list">
+          <li class="publication publication-featured" id="duap">
+            <div class="publication-venue">
+              <span class="venue-name" lang="en">IEEE TIFS</span>
+              <time class="publication-year" datetime="2026">2026</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">语音隐私</p>
+              <h3 lang="en"><a href="https://a-znk.com/papers/duap-multilingual-speech-privacy">DUAP: Disentanglement-Based Universal Adversarial Perturbations for Robust Multilingual Speech Privacy Protection</a></h3>
+              <p class="publication-authors" lang="en"><strong>Qianli Ma</strong>, Wenjie Zhang, Jiahao Chen, Jiazhen Jia, Rangding Wang, Diqun Yan</p>
+              <p class="publication-summary">利用语言特征解耦生成通用扰动，保护多语种自动语音识别场景中的语音隐私。</p>
+              <ul class="publication-links" aria-label="DUAP 论文链接">
+                <li>
+                  <a href="https://doi.org/10.1109/TIFS.2026.3671687" lang="en">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>IEEE Xplore</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="publication publication-featured" id="beyond-over-refusal">
+            <div class="publication-venue">
+              <span class="venue-name" lang="en">Findings of EMNLP</span>
+              <time class="publication-year" datetime="2026">2026</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">大模型安全</p>
+              <h3 lang="en"><a href="https://aclanthology.org/2026.findings-emnlp.188/">Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds</a></h3>
+              <p class="publication-authors" lang="en">Jiahao Chen, Rui Yin, Xinfeng Li, <strong>Qianli Ma</strong>, Tianyu Du, Zhihui Fu, Jun Wang, Zhaoxiang Wang, Shouling Ji</p>
+              <p class="publication-summary">利用模型内部表征区分指令与数据，以防御间接提示注入并减少对正常请求的误拦截。</p>
+              <ul class="publication-links" aria-label="Beyond Over-Refusal 论文链接">
+                <li>
+                  <a href="https://aclanthology.org/2026.findings-emnlp.188.pdf">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>PDF</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <p class="list-label more-publications-label">其他已发表论文</p>
+        <ul class="publication-list">
+          <li class="publication" id="mascnn">
+            <div class="publication-venue">
+              <span class="venue-name" lang="en">IJAACS</span>
+              <time class="publication-year" datetime="2025">2025</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">语音情感识别</p>
+              <h3 lang="en"><a href="https://www.inderscience.com/info/inarticle.php?artid=149806">MASCNN: speech emotion recognition using multi-head area self-attention convolutional neural network</a></h3>
+              <p class="publication-authors" lang="en"><strong>Qianli Ma</strong>, Wenjie Zhang, Diqun Yan</p>
+              <p class="publication-summary">将多头区域自注意力引入卷积网络，并在 IEMOCAP 数据集上评估语音情感分类。</p>
+              <ul class="publication-links" aria-label="MASCNN 论文链接">
+                <li>
+                  <a href="https://doi.org/10.1504/IJAACS.2025.149806">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>DOI</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="publication" id="oxicams">
+            <div class="publication-venue">
+              <span class="venue-name" lang="en">Analytical Chemistry</span>
+              <time class="publication-year" datetime="2025">2025</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">荧光传感</p>
+              <h3 lang="en"><a href="https://a-znk.com/papers/oxicams-carbon-dots-machine-learning">Ratiometric Determination and Discrimination of Oxicams via Dual-Excitation Carbon Dots Assisted by Machine Learning</a></h3>
+              <p class="publication-authors" lang="en">Yihao Zhang, <strong>Qianli Ma</strong>, Sineng Gao, Xinru Liu, Haoming Xing, Houwen Hu, Linfan Wang, Weihao Li, Ting Zhang, Yafei Hou, Da Chen</p>
+              <p class="publication-summary">将双激发碳点的荧光信号与机器学习结合，用于昔康类药物的定量检测和类别判别。</p>
+              <ul class="publication-links" aria-label="荧光传感论文链接">
+                <li>
+                  <a href="https://doi.org/10.1021/acs.analchem.5c03226" lang="en">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>ACS Publications</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <p class="section-tail"><a class="section-link" href="https://a-znk.com/papers">博客论文档案</a></p>
+      </section>
+
+      <section class="content-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="experience-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-briefcase-business"></use></svg></span>
+            <span>研究实习</span>
+          </h2>
+          <div class="section-actions">
+            <a class="section-link" href="#education">教育经历</a>
+            <a class="section-link" href="#honors">荣誉与奖项</a>
+          </div>
+        </div>
+        <ul class="profile-records">
+          <li>
+            <p class="record-period"><time datetime="2026-04">2026.04</time>–<time datetime="2026-08">2026.08</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/microsoft.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>微软亚洲研究院（MSRA）</h3>
+                <p class="record-role">研究实习生 · 社会计算组</p>
+              </div>
+              <p class="record-detail">研究安全对齐训练如何改变大模型内部的安全表征，并分析数据采样、标注标准与分布不均衡对安全评测结论的影响。</p>
+            </div>
+          </li>
+          <li>
+            <p class="record-period"><time datetime="2025-06">2025.06</time>–<time datetime="2025-08">2025.08</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/usslab.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>浙江大学 USSLAB</h3>
+                <p class="record-role">研究实习生</p>
+              </div>
+              <p class="record-detail">实现基于 Wanda 的模型剪枝变体，评估剪枝对拒答行为、有害输出风险和通用能力的影响。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="education-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-graduation-cap"></use></svg></span>
+            <span>教育经历</span>
+          </h2>
+        </div>
+        <ul class="profile-records">
+          <li>
+            <p class="record-period"><time datetime="2026-09">2026.09</time>–至今</p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/ustc.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>中国科学技术大学</h3>
+                <p class="record-role">网络空间安全 · 硕士在读</p>
+              </div>
+              <p class="record-detail">预计 <time datetime="2029-07">2029 年 7 月</time>毕业。</p>
+            </div>
+          </li>
+          <li>
+            <p class="record-period"><time datetime="2022-09">2022.09</time>–<time datetime="2026-07">2026.07</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/ningbo-university.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>宁波大学</h3>
+                <p class="record-role">计算机科学与技术 · 工学学士</p>
+              </div>
+              <div class="record-detail record-program">
+                <strong>阳明创新班</strong>
+                <p>宁波大学择优选拔的本科荣誉班。<a href="https://zsb.nbu.edu.cn/info/1015/1445.htm">2022 年浙江省高考普通类计划招生 30 人</a>。</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="honors" aria-labelledby="honors-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="honors-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg></span>
+            <span>荣誉与奖项</span>
+          </h2>
+        </div>
+        <ul class="dated-list">
+          <li>
+            <div><strong>国家奖学金</strong><span class="honor-detail">两次获得</span></div>
+            <span class="dated-meta">2023–2024、2024–2025 学年</span>
+          </li>
+          <li>
+            <div><strong>全国企业竞争模拟大赛</strong><span class="honor-detail">全国二等奖</span></div>
+            <time datetime="2025">2025</time>
+          </li>
+          <li>
+            <div><strong>全国大学生数学建模竞赛</strong><span class="honor-detail">全国二等奖 · 队长</span></div>
+            <time datetime="2023">2023</time>
+          </li>
+          <li>
+            <strong>浙江省政府奖学金</strong>
+            <span class="dated-meta">2022–2023 学年</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">开源项目</h2>
+          <a class="section-link" href="https://github.com/Yuki-zik?tab=repositories" lang="en">GitHub</a>
+        </div>
+        <ul class="project-list">
+          <li>
+            <article class="project project-featured" aria-labelledby="vivid-title">
+              <div class="project-copy">
+                <h3 id="vivid-title" lang="en">Vivid</h3>
+                <p>在 Obsidian 里把 AI 对话和 Markdown 笔记变成交互图表与可排序表格，还能导出到原生 Base 数据库和 Canvas 白板。</p>
+                <div class="project-links">
+                  <a class="resource-link" href="https://community.obsidian.md/plugins/vivid">查看插件</a>
+                  <a class="resource-link" href="https://github.com/Yuki-zik/obsidian-vivid" aria-label="Vivid 的源代码">源代码</a>
+                  <a class="resource-link" href="./assets/projects/vivid-demo.mp4" target="_blank" rel="noopener">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
+                    <span>24 秒演示</span>
+                  </a>
+                </div>
+                <fieldset class="gallery-picker">
+                  <legend class="visually-hidden">Vivid 实拍示例</legend>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="sankey" checked><span>桑基图</span></label>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="charts"><span>柱状图</span></label>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="table"><span>数据表</span></label>
+                </fieldset>
+              </div>
+              <div class="vivid-gallery">
+                <figure class="gallery-panel" data-example="sankey">
+                  <a class="media-zoom" href="./assets/projects/vivid-sankey.webp" target="_blank" rel="noopener" aria-label="放大 Vivid 的桑基图截图">
+                    <img src="./assets/projects/vivid-sankey.webp" width="1800" height="1027" loading="lazy" decoding="async" alt="Vivid 在 Obsidian 笔记中渲染的蓝绿色桑基图和下方的可排序表格">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>桑基图和可排序表格出现在同一篇 Obsidian 笔记中。</figcaption>
+                </figure>
+                <figure class="gallery-panel" data-example="charts">
+                  <a class="media-zoom" href="./assets/projects/vivid-charts.webp" target="_blank" rel="noopener" aria-label="放大 Vivid 的柱状图截图">
+                    <img src="./assets/projects/vivid-charts.webp" width="1800" height="1027" loading="lazy" decoding="async" alt="Vivid 的分组柱状图，右上角提供切换图形与查看数据的控件">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>同一组数据可以切换为柱状图、折线图、面积图或数据表。</figcaption>
+                </figure>
+                <figure class="gallery-panel" data-example="table">
+                  <a class="media-zoom" href="./assets/projects/vivid-table.webp" target="_blank" rel="noopener" aria-label="放大 Vivid 的数据表截图">
+                    <img src="./assets/projects/vivid-table.webp" width="1800" height="1021" loading="lazy" decoding="async" alt="Vivid 的交互表格带有搜索、渐变进度条与转 Base 控件">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>Markdown 表格支持搜索和排序，也可以转为 Obsidian Base。</figcaption>
+                </figure>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project" aria-labelledby="bridge-title">
+              <div class="project-copy">
+                <h3 id="bridge-title" lang="en">Better Call Codex</h3>
+                <p>用微信接回电脑上已有的 Codex 会话，在手机上切换工作区并接着做任务。Telegram 入口和 Claude Code 适配仍待实测。</p>
+                <ol class="project-flow" aria-label="消息接入本地会话的路径">
+                  <li>微信</li>
+                  <li>会话中转</li>
+                  <li>Codex CLI</li>
+                </ol>
+                <div class="project-links">
+                  <a class="resource-link" href="https://github.com/Yuki-zik/Better-Call-Codex" aria-label="Better Call Codex 的源代码">源代码</a>
+                  <a class="resource-link" href="https://github.com/Yuki-zik/Better-Call-Codex/blob/main/README.md#%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88">完整架构图</a>
+                </div>
+              </div>
+              <figure class="project-media project-cover">
+                <a class="media-zoom" href="./assets/projects/better-call-codex.webp" target="_blank" rel="noopener" aria-label="放大 Better Call Codex 的封面">
+                  <img src="./assets/projects/better-call-codex.webp" width="1500" height="993" loading="lazy" decoding="async" alt="Better Call Codex README 的黄色复古海报">
+                  <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                </a>
+              </figure>
+            </article>
+          </li>
+          <li>
+            <article class="project" aria-labelledby="taskvision-title">
+              <div class="project-copy">
+                <h3 id="taskvision-title" lang="en">TaskVision</h3>
+                <p>在 VS Code 里高亮 TODO、FIXME 等源码标注，把任务收进侧栏，再从任务直接跳回对应的代码。</p>
+                <div class="project-links">
+                  <a class="resource-link" href="https://github.com/Yuki-zik/taskvision" aria-label="TaskVision 的源代码">源代码</a>
+                </div>
+              </div>
+              <figure class="project-media taskvision-preview">
+                <a class="media-zoom" href="./assets/projects/taskvision.webp" target="_blank" rel="noopener" aria-label="放大 TaskVision 的 VS Code 截图">
+                  <img src="./assets/projects/taskvision.webp" width="1800" height="739" loading="lazy" decoding="async" alt="TaskVision 在深色 VS Code 编辑器中用不同颜色突出 BUG、NOTE、TIP 和 FIXME 等源码标注">
+                  <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                </a>
+                <figcaption>VS Code 中的源码标注高亮。</figcaption>
+              </figure>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="writing" aria-labelledby="writing-title">
+        <div class="section-heading">
+          <h2 id="writing-title">写作</h2>
+          <a class="section-link" href="https://a-znk.com/">访问博客</a>
+        </div>
+        <ul class="dated-list">
+          <li>
+            <a href="https://a-znk.com/posts/myblog-design-manual">A-Znk 的博客设计说明书</a>
+            <time datetime="2026-04-11">2026.04.11</time>
+          </li>
+          <li>
+            <a href="https://a-znk.com/posts/ant-ai-coding-review">蚂蚁 AI Coding 笔试复盘</a>
+            <time datetime="2026-03-19">2026.03.19</time>
+          </li>
+          <li>
+            <a href="https://a-znk.com/posts/paragraph-anchor-design">段落锚点短评的最小实现</a>
+            <time datetime="2026-02-20">2026.02.20</time>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-shell site-footer">
+      <p><span lang="en">© 2026 Qianli Ma</span><span class="footer-separator" aria-hidden="true">/</span>中国科学技术大学</p>
+      <a href="#top">返回顶部</a>
+    </footer>
+  </body>
+</html>

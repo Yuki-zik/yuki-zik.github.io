@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Academic homepage of Qianli Ma (A-Znk). LLM safety research, publications, education, research internships, and open source.">
+    <meta name="theme-color" content="#4e2a84">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Qianli Ma · Academic Homepage">
+    <meta property="og:description" content="LLM systems and safety, open-source projects, and technical writing.">
+    <title>Qianli Ma · Academic Homepage</title>
+    <link rel="alternate" hreflang="zh-CN" href="./index.html">
+    <link rel="icon" href="./assets/marks/a-znk.svg" type="image/svg+xml">
+    <link rel="preload" href="./assets/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body id="top">
+    <svg class="icon-definitions" width="0" height="0" aria-hidden="true" focusable="false">
+      <symbol id="icon-book-open" viewBox="0 0 24 24">
+        <path d="M12 5v16" />
+        <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+      </symbol>
+      <symbol id="icon-briefcase-business" viewBox="0 0 24 24">
+        <path d="M12 12h.01" />
+        <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+        <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+        <rect width="20" height="14" x="2" y="6" rx="2" />
+      </symbol>
+      <symbol id="icon-code-xml" viewBox="0 0 24 24">
+        <path d="m18 16 4-4-4-4" />
+        <path d="m6 8-4 4 4 4" />
+        <path d="m14.5 4-5 16" />
+      </symbol>
+      <symbol id="icon-file-text" viewBox="0 0 24 24">
+        <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+        <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+        <path d="M10 9H8" />
+        <path d="M16 13H8" />
+        <path d="M16 17H8" />
+      </symbol>
+      <symbol id="icon-git-fork" viewBox="0 0 24 24">
+        <circle cx="12" cy="18" r="3" />
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="18" cy="6" r="3" />
+        <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" />
+        <path d="M12 12v3" />
+      </symbol>
+      <symbol id="icon-graduation-cap" viewBox="0 0 24 24">
+        <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+        <path d="M22 10v6" />
+        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+      </symbol>
+      <symbol id="icon-languages" viewBox="0 0 24 24">
+        <path d="m5 8 6 6" />
+        <path d="m4 14 6-6 2-3" />
+        <path d="M2 5h12" />
+        <path d="M7 2h1" />
+        <path d="m22 22-5-10-5 10" />
+        <path d="M14 18h6" />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+      </symbol>
+      <symbol id="icon-notebook-pen" viewBox="0 0 24 24">
+        <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+        <path d="M2 6h4" />
+        <path d="M2 10h4" />
+        <path d="M2 14h4" />
+        <path d="M2 18h4" />
+        <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+        <path d="m21.854 2.147-10.94 10.939" />
+      </symbol>
+      <symbol id="icon-trophy" viewBox="0 0 24 24">
+        <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+        <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+        <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+        <path d="M4 22h16" />
+        <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+        <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+      </symbol>
+      <symbol id="icon-user-round" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="5" />
+        <path d="M20 21a8 8 0 0 0-16 0" />
+      </symbol>
+      <symbol id="icon-zoom-in" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" x2="16.65" y1="21" y2="16.65" />
+        <line x1="11" x2="11" y1="8" y2="14" />
+        <line x1="8" x2="14" y1="11" y2="11" />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="navigation-wrapper site-shell">
+        <a class="site-name" href="#top">
+          <img class="site-mark" src="./assets/marks/a-znk.svg" width="30" height="30" alt="">
+          <span>Qianli Ma<span class="name-dot" aria-hidden="true">.</span></span>
+        </a>
+        <nav class="top-navigation" aria-label="Main navigation">
+          <ul>
+            <li>
+              <a href="#about">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-user-round"></use></svg>
+                <span>About</span>
+              </a>
+            </li>
+            <li>
+              <a href="#publications">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-book-open"></use></svg>
+                <span>Papers</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-briefcase-business"></use></svg>
+                <span>Experience</span>
+              </a>
+            </li>
+            <li>
+              <a href="#projects">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-code-xml"></use></svg>
+                <span>Projects</span>
+              </a>
+            </li>
+            <li>
+              <a href="#writing">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-notebook-pen"></use></svg>
+                <span>Writing</span>
+              </a>
+            </li>
+            <li>
+              <a class="language" href="./index.html" lang="zh-CN" hreflang="zh-CN" aria-label="切换为中文">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-languages"></use></svg>
+                <span>中文</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-shell" id="main" tabindex="-1">
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="hero-heading">
+          <p class="eyebrow">University of Science and Technology of China</p>
+          <h1 id="name">Qianli Ma<span class="name-dot" aria-hidden="true">.</span></h1>
+          <p class="hero-role">Master’s student in cyberspace security · LLM safety</p>
+        </div>
+        <figure class="hero-portrait">
+          <img src="./assets/avatar.jpg" width="680" height="680" alt="A-Znk’s blog avatar" fetchpriority="high">
+          <figcaption>A-Znk</figcaption>
+        </figure>
+        <div class="hero-details">
+          <ul class="research-topics" aria-label="Research interests">
+            <li>Alignment and representations</li>
+            <li>Safety evaluation</li>
+            <li>Multimodal model provenance</li>
+          </ul>
+          <ul class="contact-links" aria-label="Contact and profiles">
+            <li class="contact-primary-item">
+              <a class="contact-primary" href="mailto:I.OVE@outlook.com">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=NTwrnCIAAAAJ">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-graduation-cap"></use></svg>
+                <span>Google Scholar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Yuki-zik">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-git-fork"></use></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://a-znk.com/en/">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-notebook-pen"></use></svg>
+                <span>Blog</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://t.me/A_Znkv" aria-label="Telegram channel">
+                <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-send"></use></svg>
+                <span>Telegram</span>
+              </a>
+            </li>
+          </ul>
+          <div class="hero-bio">
+            <p>I study <strong>LLM safety alignment and the reliability of safety evaluations</strong>, including how training changes internal representations. I also study how to verify the provenance of vision-language models through black-box access.</p>
+            <p>My published work covers speech privacy, defenses against indirect prompt injection, and speech emotion recognition. I build tools for experiments and evaluation and write about this work on my <a href="https://a-znk.com/en/">blog</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="news" aria-labelledby="news-title">
+        <div class="section-heading">
+          <h2 id="news-title">News</h2>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time class="date" datetime="2026-11-13">Nov 2026</time>
+            <p>Released <a href="https://github.com/Yuki-zik/obsidian-vivid/releases/tag/0.3.3">Vivid 0.3.3</a>. The plugin renders interactive charts and tables in Obsidian notes.</p>
+          </li>
+          <li>
+            <time class="date" datetime="2026-10">Oct 2026</time>
+            <p><a href="#beyond-over-refusal">Beyond Over-Refusal</a>, our work on defenses against indirect prompt injection, appeared in <strong>Findings of EMNLP 2026</strong>.</p>
+          </li>
+          <li>
+            <time class="date" datetime="2026">2026</time>
+            <p><a href="#duap">DUAP</a>, our work on multilingual speech privacy, appeared in <strong>IEEE TIFS</strong>.</p>
+          </li>
+        </ul>
+        <details class="archive">
+          <summary>Earlier updates <span class="archive-count">4</span></summary>
+          <ul class="news-list">
+            <li>
+              <time datetime="2026-04-11">Apr 2026</time>
+              <p>Published a <a href="https://a-znk.com/en/posts/myblog-design-manual">design guide for my blog</a>, covering topic navigation and the article reading view.</p>
+            </li>
+            <li>
+              <time datetime="2026-02-20">Feb 2026</time>
+              <p>Published a <a href="https://a-znk.com/en/posts/paragraph-anchor-design">minimal design for paragraph-level comments</a>.</p>
+            </li>
+            <li>
+              <time datetime="2025-11-13">Nov 2025</time>
+              <p><a href="#mascnn">MASCNN</a>, our work on speech emotion recognition, was published online in <strong>IJAACS</strong>.</p>
+            </li>
+            <li>
+              <time datetime="2025-09-25">Sep 2025</time>
+              <p>Our work on <a href="#oxicams">fluorescence sensing with machine learning</a> appeared in <strong>Analytical Chemistry</strong>.</p>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading">
+          <h2 id="publications-title">Publications</h2>
+          <a class="section-link" href="https://scholar.google.com/citations?user=NTwrnCIAAAAJ">Google Scholar</a>
+        </div>
+        <p class="list-label">Selected publications</p>
+        <ul class="publication-list">
+          <li class="publication publication-featured" id="duap">
+            <div class="publication-venue">
+              <span class="venue-name">IEEE TIFS</span>
+              <time class="publication-year" datetime="2026">2026</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">Speech privacy</p>
+              <h3><a href="https://a-znk.com/en/papers/duap-multilingual-speech-privacy">DUAP: Disentanglement-Based Universal Adversarial Perturbations for Robust Multilingual Speech Privacy Protection</a></h3>
+              <p class="publication-authors"><strong>Qianli Ma</strong>, Wenjie Zhang, Jiahao Chen, Jiazhen Jia, Rangding Wang, Diqun Yan</p>
+              <p class="publication-summary">Disentangling language features to generate universal perturbations for multilingual speech privacy.</p>
+              <ul class="publication-links" aria-label="Resources for the DUAP paper">
+                <li>
+                  <a href="https://doi.org/10.1109/TIFS.2026.3671687">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>IEEE Xplore</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="publication publication-featured" id="beyond-over-refusal">
+            <div class="publication-venue">
+              <span class="venue-name">Findings of EMNLP</span>
+              <time class="publication-year" datetime="2026">2026</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">LLM safety</p>
+              <h3><a href="https://aclanthology.org/2026.findings-emnlp.188/">Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds</a></h3>
+              <p class="publication-authors">Jiahao Chen, Rui Yin, Xinfeng Li, <strong>Qianli Ma</strong>, Tianyu Du, Zhihui Fu, Jun Wang, Zhaoxiang Wang, Shouling Ji</p>
+              <p class="publication-summary">Distinguishing instructions from data in model activations to detect indirect prompt injection and reduce false positives.</p>
+              <ul class="publication-links" aria-label="Resources for Beyond Over-Refusal">
+                <li>
+                  <a href="https://aclanthology.org/2026.findings-emnlp.188.pdf">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>PDF</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <p class="list-label more-publications-label">Other publications</p>
+        <ul class="publication-list">
+          <li class="publication" id="mascnn">
+            <div class="publication-venue">
+              <span class="venue-name">IJAACS</span>
+              <time class="publication-year" datetime="2025">2025</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">Speech emotion recognition</p>
+              <h3><a href="https://www.inderscience.com/info/inarticle.php?artid=149806">MASCNN: speech emotion recognition using multi-head area self-attention convolutional neural network</a></h3>
+              <p class="publication-authors"><strong>Qianli Ma</strong>, Wenjie Zhang, Diqun Yan</p>
+              <p class="publication-summary">Applying multi-head area self-attention in a CNN for speech emotion classification on IEMOCAP.</p>
+              <ul class="publication-links" aria-label="Resources for MASCNN">
+                <li>
+                  <a href="https://doi.org/10.1504/IJAACS.2025.149806">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>DOI</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="publication" id="oxicams">
+            <div class="publication-venue">
+              <span class="venue-name">Analytical Chemistry</span>
+              <time class="publication-year" datetime="2025">2025</time>
+            </div>
+            <div class="publication-body">
+              <p class="publication-topic">Fluorescence sensing</p>
+              <h3><a href="https://a-znk.com/en/papers/oxicams-carbon-dots-machine-learning">Ratiometric Determination and Discrimination of Oxicams via Dual-Excitation Carbon Dots Assisted by Machine Learning</a></h3>
+              <p class="publication-authors">Yihao Zhang, <strong>Qianli Ma</strong>, Sineng Gao, Xinru Liu, Haoming Xing, Houwen Hu, Linfan Wang, Weihao Li, Ting Zhang, Yafei Hou, Da Chen</p>
+              <p class="publication-summary">Combining fluorescence from dual-excitation carbon dots with machine learning to measure and distinguish oxicam drugs.</p>
+              <ul class="publication-links" aria-label="Resources for the fluorescence sensing paper">
+                <li>
+                  <a href="https://doi.org/10.1021/acs.analchem.5c03226">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-file-text"></use></svg>
+                    <span>ACS Publications</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <p class="section-tail"><a class="section-link" href="https://a-znk.com/en/papers">Blog paper archive</a></p>
+      </section>
+
+      <section class="content-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="experience-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-briefcase-business"></use></svg></span>
+            <span>Research internships</span>
+          </h2>
+          <div class="section-actions">
+            <a class="section-link" href="#education">Education</a>
+            <a class="section-link" href="#honors">Honors</a>
+          </div>
+        </div>
+        <ul class="profile-records">
+          <li>
+            <p class="record-period"><time datetime="2026-04">Apr</time>–<time datetime="2026-08">Aug 2026</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/microsoft.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>Microsoft Research Asia (MSRA)</h3>
+                <p class="record-role">Research Intern · Social Computing Group</p>
+              </div>
+              <p class="record-detail">Studied how safety-alignment training changes internal model representations and how sampling, annotation criteria, and distributional imbalance affect safety evaluations.</p>
+            </div>
+          </li>
+          <li>
+            <p class="record-period"><time datetime="2025-06">Jun</time>–<time datetime="2025-08">Aug 2025</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/usslab.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>Zhejiang University USSLAB</h3>
+                <p class="record-role">Research Intern</p>
+              </div>
+              <p class="record-detail">Implemented Wanda-style pruning variants and evaluated their effects on refusal behavior, harmful outputs, and general capabilities.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="education-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-graduation-cap"></use></svg></span>
+            <span>Education</span>
+          </h2>
+        </div>
+        <ul class="profile-records">
+          <li>
+            <p class="record-period"><time datetime="2026-09">Sep 2026</time>–present</p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/ustc.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>University of Science and Technology of China</h3>
+                <p class="record-role">Master’s student in Cyberspace Security</p>
+              </div>
+              <p class="record-detail">Expected graduation in <time datetime="2029-07">July 2029</time>.</p>
+            </div>
+          </li>
+          <li>
+            <p class="record-period"><time datetime="2022-09">Sep 2022</time>–<time datetime="2026-07">Jul 2026</time></p>
+            <div class="record-entry">
+              <span class="org-mark">
+                <img src="./assets/marks/ningbo-university.webp" width="40" height="40" alt="" loading="lazy" decoding="async">
+              </span>
+              <div class="record-heading">
+                <h3>Ningbo University</h3>
+                <p class="record-role">B.Eng. in Computer Science and Technology</p>
+              </div>
+              <div class="record-detail record-program">
+                <strong>Yangming Honors Program</strong>
+                <p>A selective undergraduate honors track at Yangming College. The <a href="https://zsb.nbu.edu.cn/info/1015/1445.htm" hreflang="zh-CN">2022 admissions plan</a> listed 30 places in Zhejiang’s regular Gaokao admissions.</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="honors" aria-labelledby="honors-title">
+        <div class="section-heading">
+          <h2 class="section-title-with-icon" id="honors-title">
+            <span class="heading-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-trophy"></use></svg></span>
+            <span>Honors and awards</span>
+          </h2>
+        </div>
+        <ul class="dated-list">
+          <li>
+            <div><strong>Chinese National Scholarship</strong><span class="honor-detail">Awarded twice</span></div>
+            <span class="dated-meta">2023–24 and 2024–25</span>
+          </li>
+          <li>
+            <div><strong>National Enterprise Competition Simulation</strong><span class="honor-detail">National Second Prize</span></div>
+            <time datetime="2025">2025</time>
+          </li>
+          <li>
+            <div><strong>Contemporary Undergraduate Mathematical Contest in Modeling</strong><span class="honor-detail">National Second Prize · Team captain</span></div>
+            <time datetime="2023">2023</time>
+          </li>
+          <li>
+            <strong>Zhejiang Provincial Government Scholarship</strong>
+            <span class="dated-meta">2022–23</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Open source</h2>
+          <a class="section-link" href="https://github.com/Yuki-zik?tab=repositories">GitHub</a>
+        </div>
+        <ul class="project-list">
+          <li>
+            <article class="project project-featured" aria-labelledby="vivid-title">
+              <div class="project-copy">
+                <h3 id="vivid-title">Vivid</h3>
+                <p>Turn AI conversations and Markdown notes into interactive charts and sortable tables in Obsidian. Export tables and diagrams to native Bases and Canvas boards.</p>
+                <div class="project-links">
+                  <a class="resource-link" href="https://community.obsidian.md/plugins/vivid">View plugin</a>
+                  <a class="resource-link" href="https://github.com/Yuki-zik/obsidian-vivid" aria-label="Vivid source code">Source code</a>
+                  <a class="resource-link" href="./assets/projects/vivid-demo.mp4" target="_blank" rel="noopener">
+                    <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-play"></use></svg>
+                    <span>24-second demo</span>
+                  </a>
+                </div>
+                <fieldset class="gallery-picker">
+                  <legend class="visually-hidden">Vivid screenshots</legend>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="sankey" checked><span>Sankey</span></label>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="charts"><span>Bar charts</span></label>
+                  <label class="gallery-option"><input type="radio" name="vivid-example" value="table"><span>Tables</span></label>
+                </fieldset>
+              </div>
+              <div class="vivid-gallery">
+                <figure class="gallery-panel" data-example="sankey">
+                  <a class="media-zoom" href="./assets/projects/vivid-sankey.webp" target="_blank" rel="noopener" aria-label="Enlarge the Vivid Sankey screenshot">
+                    <img src="./assets/projects/vivid-sankey.webp" width="1800" height="1027" loading="lazy" decoding="async" alt="A blue and green Sankey diagram with a sortable table below it in an Obsidian note">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>A Sankey diagram and a sortable table in the same Obsidian note.</figcaption>
+                </figure>
+                <figure class="gallery-panel" data-example="charts">
+                  <a class="media-zoom" href="./assets/projects/vivid-charts.webp" target="_blank" rel="noopener" aria-label="Enlarge the Vivid bar chart screenshot">
+                    <img src="./assets/projects/vivid-charts.webp" width="1800" height="1027" loading="lazy" decoding="async" alt="A grouped bar chart in Vivid with chart type and data view controls at the top right">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>View the same data as bars, lines, a filled area, or a table.</figcaption>
+                </figure>
+                <figure class="gallery-panel" data-example="table">
+                  <a class="media-zoom" href="./assets/projects/vivid-table.webp" target="_blank" rel="noopener" aria-label="Enlarge the Vivid table screenshot">
+                    <img src="./assets/projects/vivid-table.webp" width="1800" height="1021" loading="lazy" decoding="async" alt="Vivid table with search, cell progress bars, and a control for conversion to Obsidian Bases">
+                    <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                  </a>
+                  <figcaption>Search, sort, and convert a Markdown table into an Obsidian Base.</figcaption>
+                </figure>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project" aria-labelledby="bridge-title">
+              <div class="project-copy">
+                <h3 id="bridge-title">Better Call Codex</h3>
+                <p>Resume existing Codex sessions from WeChat and switch workspaces from your phone. The Telegram connector and Claude Code adapter are pending live testing.</p>
+                <ol class="project-flow" aria-label="How messages reach local coding sessions">
+                  <li>WeChat</li>
+                  <li>Session bridge</li>
+                  <li>Codex CLI</li>
+                </ol>
+                <div class="project-links">
+                  <a class="resource-link" href="https://github.com/Yuki-zik/Better-Call-Codex" aria-label="Better Call Codex source code">Source code</a>
+                  <a class="resource-link" href="https://github.com/Yuki-zik/Better-Call-Codex/blob/main/README.en.md#architecture">Full architecture diagram</a>
+                </div>
+              </div>
+              <figure class="project-media project-cover">
+                <a class="media-zoom" href="./assets/projects/better-call-codex.webp" target="_blank" rel="noopener" aria-label="Enlarge the Better Call Codex cover">
+                  <img src="./assets/projects/better-call-codex.webp" width="1500" height="993" loading="lazy" decoding="async" alt="Yellow retro poster from the Better Call Codex README">
+                  <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                </a>
+              </figure>
+            </article>
+          </li>
+          <li>
+            <article class="project" aria-labelledby="taskvision-title">
+              <div class="project-copy">
+                <h3 id="taskvision-title">TaskVision</h3>
+                <p>Highlight TODOs and FIXMEs in VS Code, collect them in the task sidebar, and jump directly from a task to its source line.</p>
+                <div class="project-links">
+                  <a class="resource-link" href="https://github.com/Yuki-zik/taskvision" aria-label="TaskVision source code">Source code</a>
+                </div>
+              </div>
+              <figure class="project-media taskvision-preview">
+                <a class="media-zoom" href="./assets/projects/taskvision.webp" target="_blank" rel="noopener" aria-label="Enlarge the TaskVision VS Code screenshot">
+                  <img src="./assets/projects/taskvision.webp" width="1800" height="739" loading="lazy" decoding="async" alt="Color-coded BUG, NOTE, TIP, and FIXME annotations in the dark VS Code editor">
+                  <span class="zoom-mark"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-zoom-in"></use></svg></span>
+                </a>
+                <figcaption>Source annotations highlighted in VS Code.</figcaption>
+              </figure>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="writing" aria-labelledby="writing-title">
+        <div class="section-heading">
+          <h2 id="writing-title">Writing</h2>
+          <a class="section-link" href="https://a-znk.com/en/">Visit blog</a>
+        </div>
+        <ul class="dated-list">
+          <li>
+            <a href="https://a-znk.com/en/posts/myblog-design-manual">Designing A-Znk’s blog</a>
+            <time datetime="2026-04-11">Apr 11, 2026</time>
+          </li>
+          <li>
+            <a href="https://a-znk.com/en/posts/ant-ai-coding-review">What I learned from Ant Group’s AI coding assessment</a>
+            <time datetime="2026-03-19">Mar 19, 2026</time>
+          </li>
+          <li>
+            <a href="https://a-znk.com/en/posts/paragraph-anchor-design">A minimal design for paragraph-level comments</a>
+            <time datetime="2026-02-20">Feb 20, 2026</time>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-shell site-footer">
+      <p>© 2026 Qianli Ma<span class="footer-separator" aria-hidden="true">/</span>University of Science and Technology of China</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
