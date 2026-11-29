@@ -253,6 +253,21 @@ ul {
   font-size: 1.13rem;
 }
 
+.hero-affiliation {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.hero-affiliation p + p {
+  margin-top: 3px;
+}
+
+.hero-affiliation a {
+  white-space: nowrap;
+}
+
 .research-topics {
   display: flex;
   flex-wrap: wrap;
